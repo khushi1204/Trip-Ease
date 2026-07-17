@@ -1,0 +1,322 @@
+body{
+
+    margin:0;
+
+    font-family:Arial,sans-serif;
+
+    background:#f5f7fb;
+
+}
+
+
+
+nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:#0d6efd;
+
+    color:white;
+
+    padding:15px 40px;
+
+}
+
+
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin-left:20px;
+
+}
+
+
+
+.hero{
+
+    height:350px;
+
+    background:linear-gradient(
+            135deg,
+            #0d6efd,
+            #00c6ff
+    );
+
+    color:white;
+
+    text-align:center;
+
+    padding-top:100px;
+
+}
+
+
+
+.hero h1{
+
+    font-size:50px;
+
+}
+
+
+
+.hero button{
+
+    padding:12px 30px;
+
+    border:none;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+}
+
+
+
+.cards{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    margin-top:50px;
+
+}
+
+
+
+.card{
+
+    background:white;
+
+    width:250px;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0px 5px 15px gray;
+
+}
+
+.form-container{
+
+    width:350px;
+
+    margin:80px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0px 5px 15px gray;
+
+}
+
+
+.form-container h2{
+
+    text-align:center;
+
+}
+
+
+
+.form-container input{
+
+    width:100%;
+
+    padding:10px;
+
+    margin:10px 0;
+
+    border:1px solid gray;
+
+    border-radius:5px;
+
+}
+
+
+
+.form-container button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#0d6efd;
+
+    color:white;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+}
+
+/* --- Booking Dashboard Styles --- */
+.booking-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.search-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.search-box h3, .results-section h3 {
+    margin-top: 0;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.search-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-end;
+}
+
+.search-group {
+    flex: 1;
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+.search-group label {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.search-group input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-group input:focus {
+    border-color: #0d6efd;
+}
+
+.search-btn {
+    padding: 12px 30px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+    height: 46px;
+}
+
+.search-btn:hover {
+    background: #218838;
+}
+
+/* --- Bus Result Cards --- */
+.results-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.bus-card {
+    background: white;
+    border-left: 5px solid #0d6efd;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.bus-info h4 {
+    margin: 0 0 8px 0;
+    color: #222;
+    font-size: 18px;
+}
+
+.route-details {
+    margin: 0 0 6px 0;
+    font-weight: bold;
+    color: #0d6efd;
+}
+
+.time-details {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.bus-pricing {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.seats-left {
+    font-size: 12px;
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.book-seat-btn {
+    margin-top: 5px;
+    padding: 8px 20px;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.book-seat-btn:hover {
+    background: #0b5ed7;
+}
+
+.logout-link {
+    background: rgba(255,255,255,0.15);
+    padding: 6px 15px;
+    border-radius: 4px;
+}

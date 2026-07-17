@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripEase - Book Tickets</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav>
+    <h2>🚌 TripEase</h2>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="booking.html">Bookings</a>
+        <a href="index.html" class="logout-link">Logout</a>
+    </div>
+</nav>
+
+<div class="booking-container">
+    <!-- Search Widget Segment -->
+    <div class="search-box">
+        <h3>Search Available Buses</h3>
+        <form action="#" method="GET" class="search-form">
+            <div class="search-group">
+                <label for="from">From</label>
+                <input type="text" id="from" placeholder="Source City" required>
+            </div>
+            <div class="search-group">
+                <label for="to">To</label>
+                <input type="text" id="to" placeholder="Destination City" required>
+            </div>
+            <div class="search-group">
+                <label for="date">Travel Date</label>
+                <input type="date" id="date" required>
+            </div>
+            <button type="submit" class="search-btn">Find Buses</button>
+        </form>
+    </div>
+
+    <!-- Dynamic Results Segment -->
+    <div class="results-section">
+        <h3>Available Route Options</h3>
+
+        <!-- Sample Bus Item Card -->
+        <div class="bus-card">
+            <div class="bus-info">
+                <h4>Express Liner (AC Sleeper)</h4>
+                <p class="route-details">Patna ➔ Delhi</p>
+                <p class="time-details">Departure: 06:00 PM | Arrival: 08:00 AM</p>
+            </div>
+            <div class="bus-pricing">
+                <span class="price">₹1,200</span>
+                <span class="seats-left">12 Seats left</span>
+                <button class="book-seat-btn">Select Seats</button>
+            </div>
+        </div>
+
+        <!-- Sample Bus Item Card 2 -->
+        <div class="bus-card">
+            <div class="bus-info">
+                <h4>Royal Travels (Non-AC Seater)</h4>
+                <p class="route-details">Patna ➔ Ranchi</p>
+                <p class="time-details">Departure: 08:00 AM | Arrival: 02:00 PM</p>
+            </div>
+            <div class="bus-pricing">
+                <span class="price">₹450</span>
+                <span class="seats-left">24 Seats left</span>
+                <button class="book-seat-btn">Select Seats</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+</body>
+</html>
